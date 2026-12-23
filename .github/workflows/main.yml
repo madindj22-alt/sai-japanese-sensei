@@ -9,7 +9,7 @@ jobs:
     steps:
       - name: Download source
         run: |
-          curl -L -o source.zip "https://muse.ai/files/1513040348565500/1900386074309517/2eff5ygnwsg1ma05ux7yl132/sai-github-upload.zip"
+          curl -L -o source.zip "https://muse.ai/files/1513040348565500/1163001809678295/bc0rilaicw9d2rq1rgg2f6sr/sai-github-upload.zip"
           unzip -o source.zip
           ls -la
       - name: Set up JDK 17
